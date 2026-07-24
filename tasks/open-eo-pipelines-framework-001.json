@@ -1,0 +1,30 @@
+{
+  "id": "open-eo-pipelines-framework-001",
+  "title": "Pipeline framework + reproducibility standard",
+  "project": "open-eo-pipelines",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": [
+    "earth-observation",
+    "open-science",
+    "climate"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Reproducible pipelines need a shared standard first.",
+  "objective": "Define how pipelines are specified (inputs, environment, steps, outputs, data licensing, run instructions) and reported.",
+  "acceptanceCriteria": [
+    "Defines inputs, steps, outputs, and run instructions format",
+    "Requires open datasets with recorded licenses",
+    "Includes a worked example skeleton",
+    "MIT header"
+  ],
+  "output": "deliverables/open-eo-pipelines-framework-001.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

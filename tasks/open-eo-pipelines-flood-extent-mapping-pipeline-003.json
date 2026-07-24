@@ -1,0 +1,30 @@
+{
+  "id": "open-eo-pipelines-flood-extent-mapping-pipeline-003",
+  "title": "Flood extent mapping pipeline",
+  "project": "open-eo-pipelines",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": [
+    "earth-observation",
+    "open-science",
+    "climate"
+  ],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Researchers and NGOs need a reproducible, open flood extent mapping pipeline they can run on public data.",
+  "objective": "Build a reproducible, documented flood extent mapping pipeline over open data: inputs, steps, expected outputs, and how to run it, following the framework.",
+  "acceptanceCriteria": [
+    "Documented steps and run instructions for flood extent mapping",
+    "Uses only open, appropriately-licensed data with sources recorded",
+    "Follows the framework's reproducibility standard",
+    "License header + citations"
+  ],
+  "output": "deliverables/open-eo-pipelines-flood-extent-mapping-pipeline-003.md",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}
